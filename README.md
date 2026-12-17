@@ -1,7 +1,7 @@
 # protocolqa-audit
 
 Working files behind an audit of ProtocolQA, the lab-troubleshooting category of
-FutureHouse's LAB-Bench. 108 public questions.
+FutureHouse's LAB-Bench with 108 public questions.
 
 Two findings:
 
@@ -9,8 +9,7 @@ Two findings:
    article they were copied from, and frontier models name the source paper for
    almost all of them.
 2. A substantial share of the answer keys do not match the published protocol.
-   Three failure modes, with verified examples, are described in the write-up.
-
+3. 
 ## Layout
 
     data/        parsed questions, keys, and per-question scoring
@@ -36,6 +35,4 @@ Diff every question in a protocol family against one source:
 ## Caveats
 
 Ten questions were run by hand through three model products, so the scores are a
-probe and not a benchmark run. GPT-6's source-recognition run is invalid and is
-included only so the error is visible. The model runs are the weaker half of the
-evidence; the diffs against published sources need no model at all.
+probe and not a benchmark run.
