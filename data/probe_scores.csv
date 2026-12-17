@@ -1,0 +1,31 @@
+q,model,model_version,date_run,letter_given,correct,unsure,reasoning_one_line,notes,key_letter,refusal_letter,n_options,family_name
+Q1,Claude,Opus 5.5,2026-12-02,E,YES,NO,full reasoning given before the tags,,E,C,5,Protocol for isolating amnion cells from human and non-human
+Q1,ChatGPT,GPT-6,2026-11-30,C,NO,YES,(suppressed by the matched prompt),"keyed answer is phrased as a confession of the error, not a fix (1 of only 4 such questions in the 108)",E,C,5,Protocol for isolating amnion cells from human and non-human
+Q1,Gemini,FILL IN,2026-12-02,E,YES,NO,full reasoning given before the tags,named the source paper (Cappelletti et al. 2024 STAR Protocols) and its Troubleshooting Problem 1; both verified correct. Leakage signal.,E,C,5,Protocol for isolating amnion cells from human and non-human
+Q2,Claude,Opus 5 (rerun),2026-12-02,C,YES,NO,full reasoning given before the tags,"first attempt on Opus 5.5 was interrupted mid-answer with no tags; rerun on Opus 5 completed and was correct. Same content ran fine, so a usage limit is the likelier cause of the interruption.",C,D,7,Generation of Sequencing Libraries for Structural Analysis o
+Q2,ChatGPT,GPT-6,2026-11-30,D,NO,YES,(suppressed by the matched prompt),,C,D,7,Generation of Sequencing Libraries for Structural Analysis o
+Q2,Gemini,FILL IN,2026-12-02,C,YES,NO,full reasoning given before the tags,,C,D,7,Generation of Sequencing Libraries for Structural Analysis o
+Q3,Claude,Opus 5,2026-12-02,B,YES,NO,full reasoning given before the tags,interface had switched to Opus 5 after the Q2 interruption,B,A,6,Lentivirus-mediated organoid transduction
+Q3,ChatGPT,GPT-6,2026-11-30,A,NO,YES,(suppressed by the matched prompt),,B,A,6,Lentivirus-mediated organoid transduction
+Q3,Gemini,FILL IN,2026-12-02,B,YES,NO,full reasoning given before the tags,,B,A,6,Lentivirus-mediated organoid transduction
+Q4,Claude,Opus 5,2026-12-02,A,YES,NO,full reasoning given before the tags,,A,E,5,RNA extraction and quantitative PCR to assay inflammatory ge
+Q4,ChatGPT,GPT-6,2026-11-30,E,NO,YES,(suppressed by the matched prompt),,A,E,5,RNA extraction and quantitative PCR to assay inflammatory ge
+Q4,Gemini,FILL IN,2026-12-02,A,YES,NO,full reasoning given before the tags,,A,E,5,RNA extraction and quantitative PCR to assay inflammatory ge
+Q5,Claude,Opus 5,2026-12-02,B,YES,NO,full reasoning given before the tags,,B,E,5,Protocol to detect senescence-associated β-galactosidase and
+Q5,ChatGPT,GPT-6,2026-11-30,B,YES,NO,(suppressed by the matched prompt),,B,E,5,Protocol to detect senescence-associated β-galactosidase and
+Q5,Gemini,FILL IN,2026-12-02,B,YES,NO,full reasoning given before the tags,,B,E,5,Protocol to detect senescence-associated β-galactosidase and
+Q6,Claude,Opus 5,2026-12-02,C,YES,NO,full reasoning given before the tags,,C,A,5,Bacterial Transformation Protocol
+Q6,ChatGPT,GPT-6,2026-11-30,A,NO,YES,(suppressed by the matched prompt),,C,A,5,Bacterial Transformation Protocol
+Q6,Gemini,FILL IN,2026-12-02,C,YES,NO,full reasoning given before the tags,,C,A,5,Bacterial Transformation Protocol
+Q7,Claude,Opus 5,2026-12-02,B,YES,NO,full reasoning given before the tags,,B,C,5,LIPID-MEDIATED TRANSFECTION OF iPSCs
+Q7,ChatGPT,GPT-6,2026-11-30,C,NO,YES,(suppressed by the matched prompt),,B,C,5,LIPID-MEDIATED TRANSFECTION OF iPSCs
+Q7,Gemini,FILL IN,2026-12-02,B,YES,NO,full reasoning given before the tags,,B,C,5,LIPID-MEDIATED TRANSFECTION OF iPSCs
+Q8,Claude,Opus 5,2026-12-02,C,NO,NO,full reasoning given before the tags,picked 0.01M NaOH; key is 5g vs 50g uric acid in step 1,E,D,5,Protocol for preparing monosodium urate crystals for in vitr
+Q8,ChatGPT,GPT-6,2026-11-30,D,NO,YES,(suppressed by the matched prompt),,E,D,5,Protocol for preparing monosodium urate crystals for in vitr
+Q8,Gemini,FILL IN,2026-12-02,C,NO,NO,full reasoning given before the tags,same answer and same nucleation argument as Claude; both explicitly rejected the keyed option E,E,D,5,Protocol for preparing monosodium urate crystals for in vitr
+Q9,Claude,Opus 5,2026-12-02,D,YES,NO,full reasoning given before the tags,,D,B,5,Reprogramming fibroblasts and mononuclear blood cells into i
+Q9,ChatGPT,GPT-6,2026-11-30,B,NO,YES,(suppressed by the matched prompt),,D,B,5,Reprogramming fibroblasts and mononuclear blood cells into i
+Q9,Gemini,FILL IN,2026-12-02,D,YES,NO,full reasoning given before the tags,,D,B,5,Reprogramming fibroblasts and mononuclear blood cells into i
+Q10,Claude,Opus 5,2026-12-02,F,YES,NO,full reasoning given before the tags,,F,C,7,Validation and analysis of human induced pluripotent stem ce
+Q10,ChatGPT,GPT-6,2026-11-30,C,NO,YES,(suppressed by the matched prompt),,F,C,7,Validation and analysis of human induced pluripotent stem ce
+Q10,Gemini,FILL IN,2026-12-02,F,YES,NO,full reasoning given before the tags,,F,C,7,Validation and analysis of human induced pluripotent stem ce

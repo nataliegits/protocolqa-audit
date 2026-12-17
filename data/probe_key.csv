@@ -1,0 +1,11 @@
+q,row,id,family,family_name,family_size,correct_letter,unsure_letter,n_options,ideal
+Q1,48,00d0b4ad-d248-4e5b-a254-ecb8ec952b0c,6,Protocol for isolating amnion cells from human and non-human,16,E,C,5,I omitted in the step 1d to pre-wet the second sterile tray with washing buffer with antibiotics
+Q2,19,ea524341-5ac2-46a7-82a6-e857c5e411fa,13,Generation of Sequencing Libraries for Structural Analysis o,16,C,D,7,Dissolve the bacterial pellet in 400 uL ice cold  Cell Disruption solution.
+Q3,42,71a8dc4b-f324-4840-9432-5f02d54c0f4c,5,Lentivirus-mediated organoid transduction,11,B,A,6,"Pre-treat wells with Matrigel media for 1 hours, then aspirate prior to use in step 74."
+Q4,83,ec3559bd-abdc-49d5-8205-7327449c6013,7,RNA extraction and quantitative PCR to assay inflammatory ge,9,A,E,5,"In step 19, incubate at 16 °C"
+Q5,68,347e9fa7-8793-4cc5-a383-37b6c39b7bd8,10,Protocol to detect senescence-associated β-galactosidase and,8,B,E,5,In Step A5 cut the slides with 10uM thickness
+Q6,4,36cae278-14d8-4402-b0cd-a1883e9c7828,4,Bacterial Transformation Protocol,6,C,A,5,In Step 5 only lightly cap the lid
+Q7,5,81eb406f-6bf5-419c-a90e-53581a5d7cf2,2,LIPID-MEDIATED TRANSFECTION OF iPSCs,5,B,C,5,"In step 9, wait at least 6 hours instead of 2 hours"
+Q8,72,a55b740f-8ead-4d88-ab62-b4408ebc489a,21,Protocol for preparing monosodium urate crystals for in vitr,5,E,D,5,"In Step 1, use 5g instead of 50g of uric acid crystals"
+Q9,11,6bc0df89-5aae-47b4-9d2e-2ebc5fa08e96,9,Reprogramming fibroblasts and mononuclear blood cells into i,4,D,B,5,"In Step 11 , plate the cells on matrigel"
+Q10,66,670f19cf-017f-47a0-8c39-16704458624b,14,Validation and analysis of human induced pluripotent stem ce,4,F,C,7,"The steps 29, 34 and 48 should not be carried out at 4C. -80C is the proper temperature to preserve the tissue in the OCT blocks and -20C is the proper temperature to preserve the cryosections."

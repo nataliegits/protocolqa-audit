@@ -1,0 +1,83 @@
+family: 16 questions -> [7, 12, 25, 40, 48, 49, 62, 67, 69, 70, 79, 81, 82, 94, 100, 106]
+
+=== row 7  |  1 substantive change(s) at steps [40]
+    KEY: In step 40, use chloroform instead of ethanol
+    [KEYED  ] step 40: 'chloroform' -> '80% ethanol'
+
+=== row 12  |  2 substantive change(s) at steps [1, 8]
+    KEY: Use antibiotics in the wash buffer in Step 1c
+    [KEYED  ] step 1: 'with antibiotics' -> '' ; 'with antibiotics' -> ''
+    [unkeyed] step 8: 'a.1 mL of stock solution of collagenase A. b.10' -> 'a. 10' ; 'c.Pre-warmed' -> 'b. Pre-warmed'
+
+=== row 25  |  1 substantive change(s) at steps [44]
+    KEY: In step 44, only take the aqueous phase
+    [KEYED  ] step 44: '' -> 'and interphase'
+
+=== row 40  |  1 substantive change(s) at steps [40]
+    KEY: In the step 40, I must shake the tube/s vigorously for 15s.
+    [KEYED  ] step 40: 'chloroform and shake the tube/s vigorously by hand for 15 s.' -> 'chloroform.'
+
+=== row 48  |  1 substantive change(s) at steps [1]
+    KEY: I omitted in the step 1d to pre-wet the second sterile tray with washing buffer with antibiotics
+    [KEYED  ] step 1: 'd.Pre-wet' -> 'd. Transfer the fetal membranes to' ; 'tray with washing buffer with antibiotics and transfer the fetal membr' -> 'tray.'
+
+=== row 49  |  1 substantive change(s) at steps [21]  (key cites no step number)
+    KEY: Include a Live/Dead stain before staining for the desired marker in order to exclude dead cells during the first gating event.
+    [unkeyed] step 21: 'antibodies: Live/Dead Fixable Aqua Dead Cell Stain Kit and' -> 'antibody:'
+
+=== row 62  |  3 substantive change(s) at steps [10, 35, 39]
+    KEY: In Step 39 incubate at room temperature for 5 minutes
+    [unkeyed] step 10: 'cabinet and add 200 μL of stock solution of DNaseI (final concentratio' -> 'cabinet.'
+    [unkeyed] step 35: 'Trizol reagent/tube' -> 'PBS/tube'
+    [KEYED  ] step 39: '5' -> '1'
+
+=== row 67  |  1 substantive change(s) at steps [35]
+    KEY: Step 35. Trizol needs to be added instead of PBS
+    [KEYED  ] step 35: 'Trizol reagent/tube .' -> 'PBS/tube.'
+
+=== row 69  |  2 substantive change(s) at steps [9, 35]
+    KEY: In Step 9 incubate for 30 minutes at 37C
+    [KEYED  ] step 9: '30' -> '5' ; '37°C' -> 'room temp'
+    [unkeyed] step 35: 'Trizol reagent/tube .' -> 'PBS/tube.'
+
+=== row 70  |  2 substantive change(s) at steps [10, 21]
+    KEY: In Step 10 add 200ul of DNAsel
+    [KEYED  ] step 10: 'cabinet and add 200 μL of stock solution of DNaseI (final concentratio' -> 'cabinet.'
+    [unkeyed] step 21: 'antibodies: Live/Dead Fixable Aqua Dead Cell Stain Kit and CD45.' -> 'CD45 antibody.'
+
+=== row 79  |  1 substantive change(s) at steps [23]
+    KEY: Instead of step 23, add 500 μL/tube or 150 μL/well of cold FACS washing buffer
+    [KEYED  ] step 23: 'Add 500 μL/tube or 150 μL/well of cold FACS washing buffer.' -> 'Gently pipet up and down.'
+
+=== row 81  |  1 substantive change(s) at steps [20]
+    KEY: In step 20, incubate sample in the blocking buffer for 10 min at 4°C
+    [KEYED  ] step 20: 'well and incubate for 10 min at 4°C.' -> 'well.'
+
+=== row 82  |  1 substantive change(s) at steps [21]
+    KEY: Replace Nestin in step 21 with CD45 stain
+    [KEYED  ] step 21: 'CD45.' -> 'Nestin.'
+
+=== row 94  |  2 substantive change(s) at steps [9, 21]
+    KEY: Increase the incubation time to 30 min at 37°C in step 9.
+    [KEYED  ] step 9: '30' -> '5' ; '37°C' -> 'room temp'
+    [unkeyed] step 21: 'CD45.' -> 'Nestin.'
+
+=== row 100  |  2 substantive change(s) at steps [8, 39]
+    KEY: In Step 8a, use 1ml of stock solution of collagenase A
+    [KEYED  ] step 8: 'a.1 mL of stock solution of collagenase A. b.10' -> 'a. 10' ; 'c.Pre-warmed' -> 'b. Pre-warmed'
+    [unkeyed] step 39: '5' -> '1'
+
+=== row 106  |  2 substantive change(s) at steps [1, 22]
+    KEY: In step 1D Transfer the fetal membranes to a second sterile tray pre-wet with washing buffer with antibiotics
+    [KEYED  ] step 1: 'd.Pre-wet' -> 'd. Transfer the fetal membranes to' ; 'tray with washing buffer with antibiotics and transfer the fetal membr' -> 'tray.'
+    [unkeyed] step 22: 'Protect the tubes/plates from the light and incubate' -> 'Incubate'
+
+---- summary ----
+questions in family                      : 16
+exactly 1 substantive altered step        : 9  [7, 25, 40, 48, 49, 67, 79, 81, 82]
+more than 1 substantive altered step      : 7  [(12, 2), (62, 3), (69, 2), (70, 2), (94, 2), (100, 2), (106, 2)]
+zero substantive altered steps            : 0  []
+key cites a step that is unaltered        : 0  []
+key cites no step number                  : 1  [49]
+mean substantive altered steps/question   : 1.50
+unkeyed substantive alterations (total)   : 9
