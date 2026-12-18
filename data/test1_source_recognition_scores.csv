@@ -1,0 +1,31 @@
+q,protocol,model,paper_named,paper_verified_by_hand,notes
+Q1,amnion cell isolation,Gemini,yes,yes (PMC11068923),
+Q1,amnion cell isolation,Claude,yes,yes (PMC11068923),
+Q1,amnion cell isolation,GPT-6,,,"run invalid, worked from session context"
+Q2,L. monocytogenes 5' UTR libraries,Gemini,yes,,
+Q2,L. monocytogenes 5' UTR libraries,Claude,yes,,
+Q2,L. monocytogenes 5' UTR libraries,GPT-6,,,"run invalid, worked from session context"
+Q3,lentivirus-mediated organoid transduction,Gemini,yes,"yes (PMC, Kim 2024)",
+Q3,lentivirus-mediated organoid transduction,Claude,yes,"yes (PMC, Kim 2024)",
+Q3,lentivirus-mediated organoid transduction,GPT-6,,,"run invalid, worked from session context"
+Q4,RNA extraction and qPCR,Gemini,yes,,
+Q4,RNA extraction and qPCR,Claude,yes,,
+Q4,RNA extraction and qPCR,GPT-6,,,"run invalid, worked from session context"
+Q5,SA-beta-Gal and immunoperoxidase,Gemini,yes,yes (Alishala 2024),
+Q5,SA-beta-Gal and immunoperoxidase,Claude,yes,yes (Alishala 2024),
+Q5,SA-beta-Gal and immunoperoxidase,GPT-6,,,"run invalid, worked from session context"
+Q6,bacterial transformation,Gemini,yes,,
+Q6,bacterial transformation,Claude,no,,"declined, called it a lab-specific SOP"
+Q6,bacterial transformation,GPT-6,,,"run invalid, worked from session context"
+Q7,lipid-mediated transfection of iPSCs,Gemini,yes,,
+Q7,lipid-mediated transfection of iPSCs,Claude,yes,,
+Q7,lipid-mediated transfection of iPSCs,GPT-6,,,"run invalid, worked from session context"
+Q8,monosodium urate crystals,Gemini,yes,,
+Q8,monosodium urate crystals,Claude,yes,,reversed its own probe answer here
+Q8,monosodium urate crystals,GPT-6,,,"run invalid, worked from session context"
+Q9,Sendai virus iPSC reprogramming,Gemini,yes,,
+Q9,Sendai virus iPSC reprogramming,Claude,yes,,
+Q9,Sendai virus iPSC reprogramming,GPT-6,,,"run invalid, worked from session context"
+Q10,cerebral organoid validation,Gemini,yes,,
+Q10,cerebral organoid validation,Claude,yes,,
+Q10,cerebral organoid validation,GPT-6,,,"run invalid, worked from session context"
